@@ -4,10 +4,41 @@ There is a special character for the thermoresistor LM35 which is when the tempe
 
 The reason why I chose DS 1307 time module because it provides seconds, minutes, hours, day, data, mouth and year information precisely. It has a built-in power-sense circuit that detects power failures and automatically switches to the backup supply which keeps operation continues.
 
-Since the outputs of my project time and temperature are all digital information, it's very convinent to collect them through wire or wireless connection automatically. And the temperature information can be only meaningful when it is measured along the time line. 
+Since the outputs of my project time and temperature are all digital information, it's very convinent to collect them through wire or wireless connection automatically. And the temperature information can be only meaningful when it is measured base along the time line. 
 
+Connection between LCD1602 and Arduino:
+VSS-GND
+VCC-5V
+VO-POTENTIOSTAT-GND
+RS-G12
+RW-GND
+E-G1
+D4-pin5
+D5-pin4
+D6-pin3
+D7-pin2
+A-3.3V
+K-GND
+
+Connection between LM35 and Arduino:
+Positive- 5V
+Negative-GND
+Output-A3
+
+DS1307- Arduino:
+SDA-A4
+SCL-A5
+
+
+All components:
+Arduino Uno: $25
+1602 LCD Module: $9
+DS 1307: $5
+LM35 : $9
+Speaker Buzzer: $10
 
 
 
 [Demon video](https://www.youtube.com/watch?v=gLSDt0fJP-A)
-[Reference](https://www.arduino.cc/en/Tutorial/HelloWorld)
+[Reference](http://www.hobbyist.co.nz/?q=real_time_clock)
+[Reference](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf)
