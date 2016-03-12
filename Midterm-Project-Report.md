@@ -40,5 +40,7 @@ Speaker Buzzer: $10
 
 
 [Demon video](https://www.youtube.com/watch?v=gLSDt0fJP-A)
+
 [Reference](http://www.hobbyist.co.nz/?q=real_time_clock)
+
 [Reference](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf)
